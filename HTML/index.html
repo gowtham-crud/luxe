@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXE | Fashion E-commerce</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS: keep this AFTER Bootstrap -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- 1. ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="announcement-message">
+            Free Shipping on orders above ₹999
+            <span>|</span>
+            Easy Returns
+            <span>|</span>
+            Secure Payments
+        </div>
+
+        <div class="social-links">
+            Follow Us:
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        </div>
+    </div>
+
+
+    <!-- 2. NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <a href="#" class="logo">
+            <span class="crown">♛</span>
+
+            <span class="logo-text">
+                <span class="brand-name">LUXE.</span>
+                <small>FASHION E-COMMERCE</small>
+            </span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#categories">Products</a></li>
+            <li><a href="#footer">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="#" aria-label="Search">
+                <i class="bi bi-search"></i>
+            </a>
+
+            <a href="#" aria-label="Shopping cart" class="cart-icon">
+                <i class="bi bi-bag"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+            <!-- <a href="#" aria-label="Account">
+                <i class="bi bi-person"></i>
+            </a> -->
+            <a href="account.html" aria-label="Account">
+            <i class="bi bi-person"></i>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- 3. HERO CAROUSEL -->
+    <section class="hero-carousel">
+
+        <div class="hero-content">
+
+            <p class="collection-label">NEW COLLECTION</p>
+
+            <h1>
+                Elevate Your
+                <span>Style</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover the latest fashion trends with LUXE.
+                Redefine your style with timeless elegance.
+            </p>
+
+            <a href="#new-arrivals" class="shop-btn">
+                Shop Now <span>→</span>
+            </a>
+
+        </div>
+
+
+        <div id="fashionCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="5000">
+
+            <div class="carousel-indicators">
+
+                <button type="button"
+                        data-bs-target="#fashionCarousel"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-current="true"
+                        aria-label="Slide 1"></button>
+
+                <button type="button"
+                        data-bs-target="#fashionCarousel"
+                        data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+
+                <button type="button"
+                        data-bs-target="#fashionCarousel"
+                        data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+
+            </div>
+
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="images/HERO-1.png"
+                         alt="New fashion collection">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/HERO 2.png"
+                         alt="Premium fashion collection">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/hero.jpg.png"
+                         alt="Luxury fashion collection">
+                </div>
+
+            </div>
+
+
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#fashionCarousel"
+                    data-bs-slide="prev"
+                    aria-label="Previous slide">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#fashionCarousel"
+                    data-bs-slide="next"
+                    aria-label="Next slide">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. TRUST BANNER -->
+    <section class="trust-banner">
+
+        <div class="trust-container">
+
+            <div class="trust-item">
+
+                <i class="bi bi-truck"></i>
+
+                <div class="trust-text">
+                    <h3>Free Shipping</h3>
+                    <p>On all orders</p>
+                </div>
+
+            </div>
+
+
+            <div class="trust-item">
+
+                <i class="bi bi-arrow-repeat"></i>
+
+                <div class="trust-text">
+                    <h3>Easy Returns</h3>
+                    <p>Hassle-free</p>
+                </div>
+
+            </div>
+
+
+            <div class="trust-item">
+
+                <i class="bi bi-shield-check"></i>
+
+                <div class="trust-text">
+                    <h3>Secure Payment</h3>
+                    <p>100% secure</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. SHOP BY CATEGORY -->
+    <section class="categories" id="categories" >
+
+        <div class="section-heading">
+
+            <h2>Shop by Category</h2>
+
+            <a href="#new-arrivals">
+                View All →
+            </a>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <article class="category-card">
+
+                <!-- <a href="#new-arrivals"> -->
+                    <a href="productman.html">
+                    <img src="images/hero.jpg.png"
+                         alt="Men's fashion collection">
+                    
+                    <h3>Men</h3>
+                    
+                </a>
+
+            </article>
+
+
+            <article class="category-card">
+
+                <a href="#new-arrivals">
+
+                    <img src="images/woman.webp"
+                         alt="Women's fashion collection">
+
+                    <h3>Women</h3>
+
+                </a>
+
+            </article>
+
+
+            <article class="category-card">
+
+                <a href="#new-arrivals">
+
+                    <img src="images/Accesory.jpg"
+                         alt="Fashion accessories">
+
+                    <h3>Accessories</h3>
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- 6. NEW ARRIVALS -->
+    <section class="new-arrivals" id="new-arrivals">
+
+        <div class="section-heading">
+
+            <h2>New Arrivals</h2>
+
+            <a href="products.html">
+                View All →
+            </a>
+
+        </div>
+
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <a href="products.html">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's casual fashion jacket">
+                    </a>
+
+                    <span class="product-badge">New</span>
+
+                    <a href="#" class="wishlist" aria-label="Add jacket to wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Casual Jacket</h3>
+
+                    <p class="product-price">₹2,499</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 2 -->
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <a href="products.html">
+                        <img src="https://images.unsplash.com/photo-1539100894121-4e5f9b5e8f5a?auto=format&fit=crop&w=700&q=85"
+                             alt="Women's black fashion outfit">
+                    </a>
+
+                    <a href="#" class="wishlist" aria-label="Add outfit to wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Elegant Outfit</h3>
+
+                    <p class="product-price">₹1,999</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 3 -->
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <a href="products.html">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85"
+                             alt="Beige premium fashion jacket">
+                    </a>
+
+                    <span class="product-badge">Popular</span>
+
+                    <a href="#" class="wishlist" aria-label="Add coat to wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Premium Blazer</h3>
+
+                    <p class="product-price">₹3,499</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 4 -->
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <a href="products.html">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's black premium outfit">
+                    </a>
+
+                    <a href="#" class="wishlist" aria-label="Add outfit to wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Classic Black Outfit</h3>
+
+                    <p class="product-price">₹2,499</p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- 7. WINTER COLLECTION PROMOTION -->
+    <section class="winter-banner">
+
+        <div class="winter-content">
+
+            <p>EXCLUSIVE COLLECTION</p>
+
+            <h2>
+                Winter Collection
+                <span>Up to 50% Off</span>
+            </h2>
+
+            <a href="products.html" class="winter-btn">
+                Shop Now →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- 8. FOOTER -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-column footer-brand">
+
+                <h2>LUXE.</h2>
+
+                <p>Fashion for a better you.</p>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#categories">Products</a></li>
+                    <li><a href="#">Cart</a></li>
+                    <li><a href="#">Account</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Support -->
+            <div class="footer-column">
+
+                <h3>Support</h3>
+
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Shipping</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div class="footer-column newsletter">
+
+                <h3>Newsletter</h3>
+
+                <p>Get the latest updates.</p>
+
+                <form class="newsletter-form">
+
+                    <label for="email" class="visually-hidden">
+                        Your email address
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="Your email"
+                           required>
+
+                    <button type="submit" aria-label="Subscribe">
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>© 2026 LUXE. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript: required for carousel -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

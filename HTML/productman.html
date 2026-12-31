@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Collection | LUXE</title>
+    <link rel="stylesheet" href="productman.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="index.html" class="logo">LUXE<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html">Account</a>
+    </nav>
+
+    <div class="header-icons">
+        <a href="#" aria-label="Search">⌕</a>
+        <!-- <a href="cart.html" aria-label="Favourites cart">♧</a> -->
+        <a href="cart.html" aria-label="Shopping cart">♧</a>
+        <a href="account.html" aria-label="Account">♙</a>
+    </div>
+</header>
+
+<!-- COLLECTION HERO -->
+<section class="collection-hero">
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> / </span>
+        <a href="products.html">Products</a>
+        <span> / </span>
+        <span>Men</span>
+    </div>
+
+    <h1>Our Collection</h1>
+    <p>Discover fashion that fits your style.</p>
+
+</section>
+
+<!-- MAIN COLLECTION -->
+<main class="collection-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-heading">
+            <h2>Filter By</h2>
+            <a href="products.html">Clear All</a>
+        </div>
+
+        <!-- CATEGORY -->
+        <div class="filter-section">
+            <h3>Category</h3>
+
+            <label class="filter-option">
+                <input type="checkbox" checked>
+                <span>Men</span>
+                <small>(24)</small>
+            </label>
+
+            <label class="filter-option">
+                <input type="checkbox">
+                <span>Women</span>
+                <small>(32)</small>
+            </label>
+
+            <label class="filter-option">
+                <input type="checkbox">
+                <span>Accessories</span>
+                <small>(18)</small>
+            </label>
+        </div>
+
+        <!-- PRICE -->
+        <div class="filter-section">
+            <h3>Price Range</h3>
+
+            <div class="price-values">
+                <span>₹0</span>
+                <span>₹10,000</span>
+            </div>
+
+            <input type="range" min="0" max="10000"
+                   value="10000" class="price-slider">
+
+            <div class="price-inputs">
+                <span>₹0</span>
+                <span>₹10,000</span>
+            </div>
+        </div>
+
+        <!-- SIZE -->
+        <div class="filter-section">
+            <h3>Size</h3>
+
+            <div class="size-options">
+                <label><input type="checkbox"><span>S</span></label>
+                <label><input type="checkbox"><span>M</span></label>
+                <label><input type="checkbox"><span>L</span></label>
+                <label><input type="checkbox"><span>XL</span></label>
+                <label><input type="checkbox"><span>XXL</span></label>
+            </div>
+        </div>
+
+        <!-- COLOR -->
+        <div class="filter-section">
+            <h3>Color</h3>
+
+            <div class="color-options">
+                <label title="Black">
+                    <input type="checkbox">
+                    <span class="color black"></span>
+                </label>
+
+                <label title="Beige">
+                    <input type="checkbox">
+                    <span class="color beige"></span>
+                </label>
+
+                <label title="Grey">
+                    <input type="checkbox">
+                    <span class="color grey"></span>
+                </label>
+
+                <label title="White">
+                    <input type="checkbox">
+                    <span class="color white"></span>
+                </label>
+
+                <label title="Blue">
+                    <input type="checkbox">
+                    <span class="color blue"></span>
+                </label>
+
+                <label title="Brown">
+                    <input type="checkbox">
+                    <span class="color brown"></span>
+                </label>
+
+                <label title="Red">
+                    <input type="checkbox">
+                    <span class="color red"></span>
+                </label>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- PRODUCTS AREA -->
+    <section class="products-area">
+
+        <div class="products-toolbar">
+
+            <p>Showing <strong>1–9</strong> of <strong>24</strong> products</p>
+
+            <div class="sort-area">
+                <label for="sort">Sort By:</label>
+
+                <select id="sort">
+                    <option>Popular</option>
+                    <option>Newest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Name: A to Z</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=700" alt="Men's Classic Black Shirt">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                    <span class="product-tag">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S SHIRTS</p>
+                    <h3>Men's Classic Black Shirt</h3>
+                    <p class="price">₹1,499</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 2 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700" alt="Men's Beige Trench Coat">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S OUTERWEAR</p>
+                    <h3>Men's Beige Trench Coat</h3>
+                    <p class="price">₹3,999</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 3 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700" alt="Men's Brown Hoodie">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S HOODIES</p>
+                    <h3>Men's Brown Hoodie</h3>
+                    <p class="price">₹1,899</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 4 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Men's Black T-Shirt">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S T-SHIRTS</p>
+                    <h3>Men's Black T-Shirt</h3>
+                    <p class="price">₹899</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 5 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=700" alt="Men's Beige Casual Shirt">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S SHIRTS</p>
+                    <h3>Men's Beige Casual Shirt</h3>
+                    <p class="price">₹1,299</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 6 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=700" alt="Men's Formal Black Blazer">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S FORMALS</p>
+                    <h3>Men's Formal Black Blazer</h3>
+                    <p class="price">₹4,499</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 7 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=700" alt="Men's Denim Jacket">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S JACKETS</p>
+                    <h3>Men's Premium Denim Jacket</h3>
+                    <p class="price">₹2,799</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 8 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=700" alt="Men's Casual Trousers">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S TROUSERS</p>
+                    <h3>Men's Casual Trousers</h3>
+                    <p class="price">₹1,699</p>
+                </div>
+            </article>
+
+            <!-- PRODUCT 9 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1625910513413-5fc45a3c6a5d?w=700" alt="Men's Polo T-Shirt">
+                    <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">MEN'S POLO</p>
+                    <h3>Men's Polo T-Shirt</h3>
+                    <p class="price">₹1,099</p>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+            <a href="#" class="page-arrow">←</a>
+            <a href="#" class="page-number active">1</a>
+            <a href="#" class="page-number">2</a>
+            <a href="#" class="page-number">3</a>
+            <a href="#" class="page-arrow">→</a>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>LUXE<span>.</span></h2>
+    <p>Elegance is an attitude. Discover your style with LUXE.</p>
+    <p>© 2026 LUXE. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
